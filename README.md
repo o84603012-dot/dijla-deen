@@ -1,2 +1,0 @@
-# dijla-deen
-dijla
